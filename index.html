@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Case Klap | Atom Chat</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700&family=Raleway:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <style>
+        :root {
+            --atom-orange: #E48C4A;
+            --atom-black: #111213;
+            --atom-dark-gray: #2f3237;
+            --atom-green: #00a627;
+            --atom-blue-gray: #7C98B6;
+            --atom-light-bg: #F5F8FA;
+        }
+
+        body {
+            font-family: 'Figtree', sans-serif;
+            background-color: var(--atom-light-bg);
+            color: var(--atom-dark-gray);
+            scroll-behavior: smooth;
+        }
+
+        .font-serif {
+            font-family: 'Raleway', sans-serif;
+        }
+
+        .nav-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        .gradient-bg {
+            background: linear-gradient(145deg, #FFF7F5 0%, #FFF0EC 100%);
+        }
+
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background-color: #E2E8F0;
+            z-index: 0;
+        }
+
+        .step-circle {
+            z-index: 10;
+            background: white;
+            border: 2px solid var(--atom-orange);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+    </style>
+    {{ standard_header_includes }}
+</head>
+<body class="antialiased">
+
+    <!-- Barra de Navegación -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-4">
+                    <img src="https://hubspot-integrators-prod.s3.amazonaws.com/listing/1053281.png" alt="Atom Chat" class="h-10 w-auto">
+                    <div class="w-px h-8 bg-gray-200"></div>
+                    <div class="flex items-center">
+                        <img src="https://logo.clearbit.com/https://www.klap.cl/" alt="Logo Klap" class="h-8 w-auto" onerror="this.style.display='none'; document.getElementById('logo-placeholder').style.display='flex'">
+                        <div id="logo-placeholder" style="display:none;" class="items-center">
+                            <img src="https://placehold.co/150x40/f5f8fa/33475B?text=Klap" alt="Logo de Klap" class="h-8 w-auto">
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-semibold text-gray-600">
+                    <a href="#diagnostico" class="hover:text-orange-500 transition-colors">Diagnóstico</a>
+                    <a href="#solucion" class="hover:text-orange-500 transition-colors">Solución</a>
+                    <a href="#implementacion" class="hover:text-orange-500 transition-colors">Implementación</a>
+                    <a href="#inversion" class="hover:text-orange-500 transition-colors">Inversión</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-20 bg-[#E48C4A] text-[#111213]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <p class="text-xs font-bold uppercase tracking-widest mb-4">Business Case para Klap</p>
+            <h1 class="text-5xl md:text-6xl font-serif font-extrabold mb-8 leading-tight">
+                Escalando la Conversión Digital con IA Multimodal
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg md:text-xl opacity-90 leading-relaxed">
+                Transformaremos la gestión de los 3,000 leads mensuales de Klap mediante agentes de IA que precalifican en tiempo real, eliminando el "ruido" operativo y permitiendo que su equipo de 10 expertos cierre ventas de alto valor.
+            </p>
+        </div>
+    </header>
+
+    <!-- "Lo que escuchamos" Section -->
+    <section id="diagnostico" class="py-20 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-[#2f3237]">Lo que escuchamos del equipo de Klap</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-green-200" data-aos="fade-up" data-aos-delay="100">
+                    <svg class="w-8 h-8 text-orange-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H14.017C13.4647 8 13.017 8.44772 13.017 9V14C13.017 14.5523 12.5693 15 12.017 15H11.017C10.4647 15 10.017 15.4477 10.017 16V21H14.017ZM4.017 21L4.017 18C4.017 16.8954 4.9124 16 6.017 16H9.017C9.5693 16 10.017 15.5523 10.017 15V9C10.017 8.44772 9.5693 8 9.017 8H4.017C3.46472 8 3.017 8.44772 3.017 9V14C3.017 14.5523 2.56932 15 2.017 15H1.017C0.464718 15 0.017 15.4477 0.017 16V21H4.017Z"/></svg>
+                    <p class="text-gray-600 italic mb-4">"Todos estos leads que llegan no pasan por un proceso de precalificación, sino que se asignan directamente al ejecutivo."</p>
+                    <p class="font-bold text-sm">— Ignacio Barrios</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-green-200" data-aos="fade-up" data-aos-delay="200">
+                    <svg class="w-8 h-8 text-orange-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H14.017C13.4647 8 13.017 8.44772 13.017 9V14C13.017 14.5523 12.5693 15 12.017 15H11.017C10.4647 15 10.017 15.4477 10.017 16V21H14.017ZM4.017 21L4.017 18C4.017 16.8954 4.9124 16 6.017 16H9.017C9.5693 16 10.017 15.5523 10.017 15V9C20.017 8.44772 19.5693 8 9.017 8H4.017C3.46472 8 3.017 8.44772 3.017 9V14C3.017 14.5523 2.56932 15 2.017 15H1.017C0.464718 15 0.017 15.4477 0.017 16V21H4.017Z"/></svg>
+                    <p class="text-gray-600 italic mb-4">"Hay muchos leads basura... persona que se confundió en el anuncio. Genera pérdida de tiempo para los ejecutivos."</p>
+                    <p class="font-bold text-sm">— Ignacio Barrios</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-green-200" data-aos="fade-up" data-aos-delay="300">
+                    <svg class="w-8 h-8 text-orange-400 mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H14.017C13.4647 8 13.017 8.44772 13.017 9V14C13.017 14.5523 12.5693 15 12.017 15H11.017C10.4647 15 10.017 15.4477 10.017 16V21H14.017ZM4.017 21L4.017 18C4.017 16.8954 4.9124 16 6.017 16H9.017C9.5693 16 10.017 15.5523 10.017 15V9C20.017 8.44772 19.5693 8 9.017 8H4.017C3.46472 8 3.017 8.44772 3.017 9V14C3.017 14.5523 2.56932 15 2.017 15H1.017C0.464718 15 0.017 15.4477 0.017 16V21H4.017Z"/></svg>
+                    <p class="text-gray-600 italic mb-4">"Podríamos liberar las restricciones de segmentación en los anuncios y tener mayor cantidad de leads a menor costo."</p>
+                    <p class="font-bold text-sm">— Ignacio Barrios</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diagnóstico vs Solución -->
+    <section id="solucion" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-serif font-bold mb-8 flex items-center">
+                        <span class="bg-red-100 p-2 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                        </span>
+                        Estado Actual
+                    </h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div class="mt-1 bg-red-100 text-red-600 rounded-full p-1 mr-3">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                            </div>
+                            <p class="text-gray-600">Alta carga de leads no calificados (basura) que consumen el 30% del tiempo del equipo.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="mt-1 bg-red-100 text-red-600 rounded-full p-1 mr-3">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                            </div>
+                            <p class="text-gray-600">Manualidad extrema en la primera interacción vía WhatsApp/Web.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="mt-1 bg-red-100 text-red-600 rounded-full p-1 mr-3">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                            </div>
+                            <p class="text-gray-600">Falta de sincronización bidireccional inmediata con FreshSales.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div data-aos="fade-left">
+                    <h2 class="text-3xl font-serif font-bold mb-8 flex items-center text-[#00a627]">
+                        <span class="bg-green-100 p-2 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-[#00a627]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </span>
+                        Estado Futuro (Atom Chat)
+                    </h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div class="mt-1 bg-green-100 text-[#00a627] rounded-full p-1 mr-3">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <p class="text-gray-600">Agente de IA Pre-calificador que solo deriva leads con intención real de compra.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="mt-1 bg-green-100 text-[#00a627] rounded-full p-1 mr-3">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <p class="text-gray-600">Centralización de WhatsApp API, Instagram y Web en un solo lugar.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="mt-1 bg-green-100 text-[#00a627] rounded-full p-1 mr-3">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <p class="text-gray-600">Integración nativa vía API con FreshSales para trazabilidad 360°.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="mt-1 bg-green-100 text-[#00a627] rounded-full p-1 mr-3">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <p class="text-gray-600">Escalabilidad: Capacidad para duplicar leads sin duplicar el equipo humano.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementación Section -->
+    <section id="implementacion" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold">Plan de Implementación Estratégica</h2>
+                <p class="text-gray-500 mt-4 italic">Tiempo estimado: 4 a 6 semanas</p>
+            </div>
+            
+            <div class="relative timeline-line">
+                <div class="mb-12 flex items-center w-full" data-aos="fade-right">
+                    <div class="w-1/2 pr-8 text-right hidden md:block">
+                        <h3 class="text-xl font-bold text-orange-600">Fase 1: Kickoff & Alineación</h3>
+                        <p class="text-gray-600">Definición de stakeholders, canales y roadmap del proyecto.</p>
+                    </div>
+                    <div class="step-circle w-12 h-12 flex items-center justify-center rounded-full text-orange-600 font-bold shrink-0">1</div>
+                    <div class="w-full md:w-1/2 pl-8">
+                        <h3 class="text-xl font-bold text-orange-600 md:hidden">Fase 1: Kickoff</h3>
+                        <p class="text-gray-600 md:hidden">Definición de stakeholders y canales.</p>
+                        <ul class="text-sm text-gray-500 mt-2 list-disc ml-4 md:ml-0">
+                            <li>Validación de alcance comercial.</li>
+                            <li>Configuración de accesos Meta.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mb-12 flex items-center w-full" data-aos="fade-left">
+                    <div class="w-1/2 pr-8 text-right hidden md:block">
+                        <ul class="text-sm text-gray-500 mt-2 list-none">
+                            <li>Diseño de flujos CUX.</li>
+                            <li>Entrenamiento de Agente IA.</li>
+                        </ul>
+                    </div>
+                    <div class="step-circle w-12 h-12 flex items-center justify-center rounded-full text-orange-600 font-bold shrink-0">2</div>
+                    <div class="w-full md:w-1/2 pl-8">
+                        <h3 class="text-xl font-bold text-orange-600">Fase 2: Implementación Inbound</h3>
+                        <p class="text-gray-600">Levantamiento de información y construcción de flujos conversacionales.</p>
+                    </div>
+                </div>
+
+                <div class="mb-12 flex items-center w-full" data-aos="fade-right">
+                    <div class="w-1/2 pr-8 text-right hidden md:block">
+                        <h3 class="text-xl font-bold text-orange-600">Fase 3: Integración & Pruebas</h3>
+                        <p class="text-gray-600">Conexión API con FreshSales y Zapier.</p>
+                    </div>
+                    <div class="step-circle w-12 h-12 flex items-center justify-center rounded-full text-orange-600 font-bold shrink-0">3</div>
+                    <div class="w-full md:w-1/2 pl-8">
+                        <h3 class="text-xl font-bold text-orange-600 md:hidden">Fase 3: Integración</h3>
+                        <p class="text-gray-600 md:hidden">Conexión API con FreshSales.</p>
+                        <p class="text-sm text-gray-500 mt-2">Pruebas funcionales de punta a punta (Lead -> IA -> CRM).</p>
+                    </div>
+                </div>
+
+                <div class="mb-12 flex items-center w-full" data-aos="fade-left">
+                    <div class="w-1/2 pr-8 text-right hidden md:block">
+                        <p class="text-sm text-gray-500">Capacitación al equipo de 10 ejecutivos.</p>
+                    </div>
+                    <div class="step-circle w-12 h-12 flex items-center justify-center rounded-full text-orange-600 font-bold shrink-0">4</div>
+                    <div class="w-full md:w-1/2 pl-8">
+                        <h3 class="text-xl font-bold text-orange-600">Fase 4: Go-Live & Producción</h3>
+                        <p class="text-gray-600">Habilitación de canales productivos y monitoreo de métricas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Escenarios de Suscripción (Comparativa) -->
+    <section id="escenarios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-[#2f3237]">Escenarios de Suscripción</h2>
+                <p class="text-gray-500 mt-2">Opciones de planes disponibles según volumen.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="pricing-card bg-white border-2 border-orange-500 rounded-2xl p-8 shadow-xl flex flex-col relative transform scale-105 z-10">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-orange-500 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Plan Elegido</div>
+                    <h3 class="text-xl font-bold mb-4">Professional I</h3>
+                    <div class="text-4xl font-extrabold mb-6">$1,100 <span class="text-sm font-normal text-gray-500">/mes</span></div>
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8 flex-grow">
+                        <li class="flex items-center"><svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> 5,500 Conversaciones</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> 3 Números WhatsApp</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Usuarios Ilimitados</li>
+                    </ul>
+                    <div class="text-xs text-gray-400 mt-auto">Excedente: 0.30 USD</div>
+                </div>
+
+                <div class="pricing-card bg-white border border-gray-200 rounded-2xl p-8 shadow-sm flex flex-col hover:border-orange-500">
+                    <h3 class="text-xl font-bold mb-4">Professional II</h3>
+                    <div class="text-4xl font-extrabold mb-6">$2,100 <span class="text-sm font-normal text-gray-500">/mes</span></div>
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8 flex-grow">
+                        <li class="flex items-center"><svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> 10,500 Conversaciones</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> 3 Números WhatsApp</li>
+                    </ul>
+                    <div class="text-xs text-gray-400 mt-auto">Excedente: 0.30 USD</div>
+                </div>
+
+                <div class="pricing-card bg-white border border-gray-200 rounded-2xl p-8 shadow-sm flex flex-col hover:border-orange-500">
+                    <h3 class="text-xl font-bold mb-4">Enterprise</h3>
+                    <div class="text-4xl font-extrabold mb-6">$3,180 <span class="text-sm font-normal text-gray-500">/mes</span></div>
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8 flex-grow">
+                        <li class="flex items-center"><svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> 20,000 Conversaciones</li>
+                        <li class="flex items-center"><svg class="w-4 h-4 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> 5 Números WhatsApp</li>
+                    </ul>
+                    <div class="text-xs text-gray-400 mt-auto">Excedente: 0.226 USD</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inversión Detallada (Propuesta Klap) -->
+    <section id="inversion" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold">Resumen de Propuesta Comercial</h2>
+                <p class="text-orange-600 font-bold mt-2">Oferta Especial: Plan Professional para Klap</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-2xl overflow-hidden" data-aos="zoom-in">
+                <table class="w-full text-left">
+                    <thead class="bg-gray-100 text-gray-600 uppercase text-xs font-bold tracking-wider">
+                        <tr>
+                            <th class="px-6 py-4">Producto / Servicio</th>
+                            <th class="px-6 py-4">Detalle</th>
+                            <th class="px-6 py-4 text-right">Monto (USD)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr>
+                            <td class="px-6 py-4 font-semibold">Plan Professional Base</td>
+                            <td class="px-6 py-4 text-sm text-gray-500">5,500 conversaciones mensuales, IA personalizada, usuarios ilimitados.</td>
+                            <td class="px-6 py-4 text-right">$1,100.00</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-semibold">Implementación Estratégica</td>
+                            <td class="px-6 py-4 text-sm text-gray-500">Setup, CUX, Integración FreshSales y Onboarding.</td>
+                            <td class="px-6 py-4 text-right">$1,500.00</td>
+                        </tr>
+                        <tr class="bg-green-50">
+                            <td class="px-6 py-4 font-bold text-green-700">Bonificación: Exoneración de Implementación</td>
+                            <td class="px-6 py-4 text-sm text-green-600 font-medium italic">Descuento aplicado por cierre estratégico.</td>
+                            <td class="px-6 py-4 text-right text-green-700">-$1,500.00</td>
+                        </tr>
+                        <tr class="bg-blue-50">
+                            <td class="px-6 py-4 font-bold text-blue-700">Beneficio Pago con Tarjeta (TC)</td>
+                            <td class="px-6 py-4 text-sm text-blue-600 font-medium italic">5% de descuento sobre el valor mensual de suscripción.</td>
+                            <td class="px-6 py-4 text-right text-blue-700">-$55.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot class="bg-[#111213] text-white">
+                        <tr>
+                            <td colspan="2" class="px-6 py-6 font-serif text-xl font-bold">Nueva Inversión Mensual</td>
+                            <td class="px-6 py-6 text-right text-2xl font-bold text-orange-400">$1,045.00</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="mt-8 text-center">
+                <p class="text-sm text-gray-500 italic">
+                    * El descuento del 5% es aplicable de manera recurrente al mantener el método de pago vía Tarjeta de Crédito.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Final -->
+    <section class="py-20 bg-[#E48C4A]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="zoom-in">
+            <h2 class="text-4xl font-serif font-extrabold text-white mb-6">¿Avanzamos con la propuesta?</h2>
+            <p class="text-white/90 text-xl mb-10">Estamos listos para transformar la operación de Klap y convertir a su equipo en una máquina de cierre altamente eficiente.</p>
+            <a href="https://meetup.atomchat.io/meetings/daniel-hidalgo3" target="_blank" class="inline-block bg-[#111213] text-white px-10 py-5 rounded-full text-lg font-bold shadow-2xl hover:bg-black transition-all transform hover:-translate-y-2">
+                Agendar reunión de 30 minutos
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Legal -->
+    <footer class="bg-white py-12 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-8 md:space-y-0">
+                <div class="flex items-center space-x-2">
+                    <img src="https://hubspot-integrators-prod.s3.amazonaws.com/listing/1053281.png" alt="Atom Logo" class="h-6">
+                    <span class="text-gray-400 text-sm">© 2024 Atom Chat. Todos los derechos reservados.</span>
+                </div>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="https://info.atomchat.io/terminos-y-condiciones-de-suscripcion-de-atom" target="_blank" class="px-4 py-2 text-xs font-bold text-gray-500 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors">Términos y Condiciones</a>
+                    <a href="https://info.atomchat.io/acuerdo-de-nivel-de-servicio-atom-ans" target="_blank" class="px-4 py-2 text-xs font-bold text-gray-500 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors">Acuerdo ANS</a>
+                    <a href="https://info.atomchat.io/politica-de-tratamiento-de-datos" target="_blank" class="px-4 py-2 text-xs font-bold text-gray-500 border border-gray-200 rounded-full hover:bg-gray-50 transition-colors">Protección de Datos</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        window.onscroll = function() {
+            const navbar = document.getElementById("navbar");
+            if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) {
+                navbar.classList.add("nav-shadow");
+            } else {
+                navbar.classList.remove("nav-shadow");
+            }
+        };
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+    {{ standard_footer_includes }}
+</body>
+</html>
